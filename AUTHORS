@@ -1,0 +1,50 @@
+DalaranProxy - copyright holders and contributors
+=================================================
+
+DalaranProxy is licensed under the GNU General Public License version 3
+(see LICENSE). It is a fork of HermesProxy and contains code from
+CypherCore. Components under other licenses are listed in
+THIRD_PARTY_NOTICES.md.
+
+DalaranProxy (2026-)
+  Copyright (C) 2026 DalaranProxy contributors
+  3.4.3 client / 3.3.5a server work, built-in client launcher, cleanup.
+
+HermesProxy WotLK fork (2025)
+  3.4.3 client / 3.3.5a server support on top of HermesProxy.
+  Ivan (Co0lDoge)
+
+HermesProxy (2022-2025)
+  Copyright (C) WowLegacyCore
+  https://github.com/WowLegacyCore/HermesProxy
+  Contributors (from the git history): ratkosrb, _BLU, MaxtorCoder,
+  insunaa, celguar, hondacrx, Lihvar, Kittnz, Fearyii, 7upcat
+
+CypherCore (2012-2020)
+  Copyright (C) CypherCore
+  https://github.com/CypherCore/CypherCore
+  Licensed under the GNU GPL version 3 or later. Files taken from it keep
+  their CypherCore copyright headers.
+
+CypherCoreClassicWOTLK
+  https://github.com/RioMcBoo/CypherCoreClassicWOTLK
+  RioMcBoo's 3.4.x fork of CypherCore, GNU GPL version 3. Source of the time
+  types (Framework/Util/Time, DalaranProxy/World/Server/Time), the update
+  fields, and the talent, achievement and Dungeon Finder definitions.
+
+BotFarm
+  https://github.com/jackpoz/BotFarm
+  jackpoz and contributors. Source, through HermesProxy, of the 3.3.5a login
+  code: Framework/Cryptography/ARC4.cs and HashHelper.cs, parts of
+  DalaranProxy/Auth/AuthClient.cs, World/Client/LegacyWorldCrypt.cs and
+  Framework/Util/Extensions.cs. See THIRD_PARTY_NOTICES.md for its license.
+
+Arctium Emulation (2012-2014)
+  Framework/Cryptography/SARC4.cs and ShaHmac.cs, through CypherCore.
+
+WowPacketParser
+  https://github.com/TrinityCore/WowPacketParser
+  The hex printer in Framework/IO/ByteBuffer.cs. GNU GPL version 3.
+
+The authors of each HermesProxy change are in its git history:
+https://github.com/WowLegacyCore/HermesProxy

@@ -1,0 +1,27 @@
+- [X] Preview talents does not work
+- [ ] When `miss` happends with ability (`Heroic strike`), it does not say `miss`, but I dont know if it should
+- [ ] When using `canibalize`, no animation is active on player
+- [X] When leveling up skill do second or more rank, it does not work until relogin
+- [ ] On some cases, quest turn in does not close after turning in quest (possible on quest pick reward)
+- [ ] Wind rider moves janky when taking flight path
+- [ ] Receiving POI from Guard for direction is not appearing on map
+- [ ] Chars in real world hair/face mismatched
+- [ ] Warr, when casting heoic strtike and no rage is present, is says not enough mana instead of not enough rage
+- [ ] Defensive stance for warr, when quest completed, I only got spell after relogging
+- [ ] Stable master: the first time you stable your last (current) pet in a session, the "Current Pet" button keeps showing it; the data is correct (`GetStablePetInfo(0)` is nil) and later tries are fine - the window does not redraw that button
+- [ ] Arenas need a full checkup: the "players remaining" text shows 0 for both teams from the start, and the end scoreboard was the battleground one. Untested fix: the queue id now carries the arena type/team size (BattlefieldStatusHeader). Next step: read world states 3600/3601 from a packet capture
+- [ ] Auction house: receiving mail and getting the items
+- [ ] Auction house: sending mail with items
+- [ ] Auction house: proper notifications
+
+Found by reading the code, not yet checked in game:
+- [ ] In a battleground, the group is treated as the normal party (`GroupHandler.cs`)
+- [ ] If a group member kills something while you are looting, the next loot can be credited to the wrong corpse (`LootHandler.cs`)
+- [ ] Unlearned professions stay in the skill list until relog (`UpdateHandler.cs`)
+- [ ] The completed quests file grows on every loading screen (`QuestHandler.cs`)
+- [ ] Queueing for a specific dungeon is shown as Random (`Client/PacketHandlers/LFGHandler.cs`)
+- [ ] Your own Dungeon Finder role is not passed on (`GroupHandler.cs`)
+- [ ] Every party member is marked as Alliance (`GroupHandler.cs`)
+- [ ] Hunter pet talents are dropped, so pet talent trees do not work (`TalentHandler.cs`)
+- [ ] A login the server refuses waits 30 seconds before failing (`WorldClient.cs`)
+- [ ] Server packets over 32 KB, such as very large guild rosters: fixed, tested outside the game only

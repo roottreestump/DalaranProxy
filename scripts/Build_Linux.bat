@@ -1,0 +1,1 @@
+dotnet publish ..\DalaranProxy -p:PublishSingleFile=true -p:DebugType=None -p:DebugSymbols=false -c release -r linux-x64 --self-contained
